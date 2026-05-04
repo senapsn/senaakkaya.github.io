@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Impressum & Datenschutz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1a0000, #330000);
+      color: #fff;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 80px auto;
+      background: #1f1f1f;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.3);
+    }
+
+    h1 {
+      color: #ff2e2e;
+    }
+
+    .tabs {
+      display: flex;
+      margin-bottom: 20px;
+    }
+
+    .tab {
+      padding: 10px 20px;
+      cursor: pointer;
+      background: #330000;
+      margin-right: 10px;
+      border-radius: 8px;
+    }
+
+    .tab.active {
+      background: #ff2e2e;
+    }
+
+    .content {
+      display: none;
+    }
+
+    .content.active {
+      display: block;
+    }
+
+    a {
+      color: #ff4d4d;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Rechtliche Angaben</h1>
+
+  <div class="tabs">
+    <div class="tab active" onclick="showTab('impressum')">Impressum</div>
+    <div class="tab" onclick="showTab('datenschutz')">Datenschutz</div>
+  </div>
+
+  <!-- IMPRESSUM -->
+  <div id="impressum" class="content active">
+    <h2>Impressum</h2>
+
+    <p><strong>Angaben gemäß § 5 TMG:</strong></p>
+
+    <p>
+      Sena Akkaya<br>
+      Kollwitzstr. 76<br>
+      10435 Berlin<br>
+      Deutschland
+    </p>
+
+    <p><strong>Kontakt:</strong><br>
+      E-Mail: senaakkayatt@gmail.com
+    </p>
+
+    <p><strong>Verantwortlich für den Inhalt:</strong><br>
+      Sena Akkaya<br>
+      Kollwitzstr. 76<br>
+      10435 Berlin
+    </p>
+  </div>
+
+  <!-- DATENSCHUTZ -->
+  <div id="datenschutz" class="content">
+    <h2>Datenschutzerklärung</h2>
+
+    <p>Diese Website dient ausschließlich der Bereitstellung eines Impressums.</p>
+
+    <h3>Verantwortlicher</h3>
+    <p>
+      Sena Akkaya<br>
+      Kollwitzstr. 76<br>
+      10435 Berlin<br>
+      E-Mail: senaakkayatt@gmail.com
+    </p>
+
+    <h3>Datenerfassung</h3>
+    <p>Beim Besuch der Seite werden automatisch technische Daten (z. B. IP-Adresse, Browser) erfasst.</p>
+
+    <h3>Twitch</h3>
+    <p>
+      Für Inhalte auf Twitch gelten deren Datenschutzrichtlinien:<br>
+      <a href="https://www.twitch.tv/p/de-de/legal/privacy-notice/" target="_blank">
+        Twitch Datenschutzerklärung
+      </a>
+    </p>
+
+    <h3>Rechte</h3>
+    <p>Du hast das Recht auf Auskunft, Löschung und Berichtigung deiner Daten.</p>
+  </div>
+
+</div>
+
+<script>
+  function showTab(tabId) {
+    document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+
+    document.getElementById(tabId).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
